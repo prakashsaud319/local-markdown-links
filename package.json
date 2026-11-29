@@ -1,0 +1,9 @@
+{
+  "name": "local-markdown-links",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Check local Markdown links without network requests or dependencies.",
+  "type": "module",
+  "scripts": { "test": "node --test", "check": "node cli.js" },
+  "engines": { "node": ">=22" }
+}
